@@ -1,3 +1,6 @@
-1️⃣ Qual categoria do OWASP Top 10 é mais crítica para saúde? (justificar)
-2️⃣ Qual técnica do NIST detecta falhas mais cedo (Shift Left)?
-3️⃣ Qual parte do CareOps+ tem maior risco inicial?
+1-  Qual categoria do OWASP Top 10 você considera mais crítica para aplicações de saúde? Justifique.
+A categoria que considero mais crítica é A01 –Broken Access Control, pois aplicações de saúde lidam com dados extremamente sensíveis e regulados. Qualquer falha de controle de acesso pode permitir que um usuário visualize informações clínicas de outros pacientes, resultando em danos legais, reputacionais, financeiros e até riscos diretos ao paciente.
+2- Qual técnica do NIST 800-115 faz mais sentido para detectar falhas precocemente (Shift Left)?
+A técnica mais alinhada ao Shift Left é a Análise Estática de Código (SAST), pois ela é executada durante o desenvolvimento, antes da aplicação ir para produção. Assim, vulnerabilidades como autenticação fraca, falhas criptográficas e validação de entrada podem ser detectadas e corrigidas rapidamente, reduzindo custo e impacto.
+3 - Qual elemento do CareOps+ você acredita que merece atenção imediata em termos de risco?
+O mecanismo de autenticação e controle de acesso do CareOps+ representa o risco mais crítico no momento, já que não existe proteção suficiente para garantir que somente o usuário correto acesse seus dados de saúde. Sem políticas como bloqueio de tentativas, MFA e regras de autorização mais robustas, há alto risco de violação de dados sensíveis.
