@@ -1,1 +1,1 @@
-
+A atividade me mostrou como ameaças reais (de supply chain, credenciais, nuvem e autenticação) impactam diretamente aplicações como o CareOps+. Também aprendi a relacionar essas ameaças com práticas de segurança do NIST SSDF e OWASP SAMM, reforçando controles em todo o ciclo DevSecOps. A inteligência de ameaças ajuda a priorizar testes, corrigir vulnerabilidades mais cedo e proteger pipelines CI/CD, nuvem e dados sensíveis de saúde. Isso torna o SDLC mais seguro, com foco no que realmente é explorado hoje. 
